@@ -10,7 +10,8 @@ Later in de minor heb ik een opdracht gedaan voor Larissa. Zij ziet nog maar 1% 
 
 
 ### Verbeteringen
-Dingen die developers kunnen implementeren om het web toegankelijker te maken voor mensen die het web op een andere manier gebruiken:
+
+Tijdens de weekly nerd van Léonie Watson en het werken met Larissa ben ik tot een aantal dingen gekomen die developers kunnen implementeren om het web toegankelijker te maken voor mensen die het web op een andere manier gebruiken:
 
 - ``` Tabindex ```
 - Voldoende ruimte tussen verschillende elementen

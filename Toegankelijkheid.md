@@ -7,6 +7,10 @@ Léonie Watson kwam langs om een talk te geven over toegankelijk op het web voor
 
 Léonie is directeur van TetraLogical; een lid van de W3C Advisory Board; co-voorzitter van de W3C Web Applications Working Group; en lid van de BIMA Inclusive Design Council. Léonie is tevens blind en is dus een enorme ervaringsdeskundige als het gaat om het web gebruiken met een screen reader. Omdat ze zelf van de screen reader gebruik maakt, wil ze ervoor zorgen dat de toegankelijkheid zo goed mogelijk wordt voor iedereen op het internet en niet alleen voor de mensen die geen disability hebben.
 
+## Wat vertelde Léonie?
+
+Léonie vertelde dat het dus lastig is om een website goed te kunnen gebruiken met een screen reader, omdat sommige dingen bijvoorbeeld raar worden voorgelezen of omdat dingen niet goed toegankelijk zijn.
+
 ### Trainingsschema Larissa
 
 Later in de minor heb ik een opdracht gedaan voor Larissa. Zij ziet nog maar 1% en maakt daarom gebruik van een screen reader. Ze is topsportster en maakt daarbij gebruik van trainingsschema's. Deze trainingsschema's waren voor haar niet te gebruiken, omdat je van deze de kleuren moest kunnen zien om het schema te kunnen begrijpen. Daarom ben ik daarmee aan de slag gegaan en heb ik zelf ontdekt hoe lastig het is om een website te gebruiken met een screen reader. Echter kwam ik erachter dat je bijvoorbeeld door het toevoegen van een tabindex aan een HTML-element, je het gebruik van je website al kan vergemakkelijken.

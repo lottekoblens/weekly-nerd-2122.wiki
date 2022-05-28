@@ -3,6 +3,9 @@ Léonie Watson kwam langs om een talk te geven over toegankelijk op het web voor
 <img src="https://github.com/lottekoblens/weekly-nerd-2122/blob/master/images/leonie.jpeg" width="650">
 
 
+## Wie is Léonie Watson?
+
+Léonie is directeur van TetraLogical; een lid van de W3C Advisory Board; co-voorzitter van de W3C Web Applications Working Group; en lid van de BIMA Inclusive Design Council. Léonie is tevens blind en is dus een enorme ervaringsdeskundige als het gaat om het web gebruiken met een screen reader. Omdat ze zelf van de screen reader gebruik maakt, wil ze ervoor zorgen dat de toegankelijkheid zo goed mogelijk wordt voor iedereen op het internet en niet alleen voor de mensen die geen disability hebben.
 
 ### Trainingsschema Larissa
 

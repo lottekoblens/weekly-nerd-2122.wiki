@@ -20,13 +20,13 @@ Later in de minor heb ik een opdracht gedaan voor Larissa. Zij ziet nog maar 1% 
 
 Tijdens de weekly nerd van Léonie Watson en het werken met Larissa ben ik tot een aantal dingen gekomen die developers kunnen implementeren om het web toegankelijker te maken voor mensen die het web op een andere manier gebruiken:
 
-- ``` Tabindex ```, dit maakt het mogelijk voor de gebruiker om door je elementen heen te gaan met de TAB-toets
-- Voldoende ruimte tussen verschillende elementen
-- Geen pop-up's waar je niet met escape uit kan komen
+- ``` Tabindex ```, dit maakt het mogelijk voor de gebruiker om door je elementen heen te gaan met de TAB-toets.
+- Voldoende ruimte tussen verschillende elementen.
+- Geen pop-up's waar je niet met escape uit kan komen.
 - Als je op een bepaalde content pagina komt, dan zorgen dat je niet weer eerst door de navigatie heen moet. Maar dat je gelijk bij de content uitkomt en daarna pas de navigatie krijgt.
-- Gebruik header, nav, main en footer elementen
-- ALT-tekst toevoegen die bij de gebruiker het gevoel aanwakkert dat je wilt bereiken
-- Geef de gebruiker feedback als ze iets hebben gedaan en zorg dat deze feedback niet alleen visueel is maar dat je het ook ontvangt als je met een screen reader door de site heen gaat
+- Gebruik header, nav, main en footer elementen.
+- ALT-tekst toevoegen die bij de gebruiker het gevoel aanwakkert dat je wilt bereiken.
+- Geef de gebruiker feedback als ze iets hebben gedaan en zorg dat deze feedback niet alleen visueel is maar dat je het ook ontvangt als je met een screen reader door de site heen gaat.
 
 ## Bronnen
 

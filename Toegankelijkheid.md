@@ -25,6 +25,7 @@ Tijdens de weekly nerd van Léonie Watson en het werken met Larissa ben ik tot e
 - Geen pop-up's waar je niet met escape uit kan komen
 - Als je op een bepaalde content pagina komt, dan zorgen dat je niet weer eerst door de navigatie heen moet. Maar dat je gelijk bij de content uitkomt en daarna pas de navigatie krijgt.
 - Gebruik header, nav, main en footer elementen
+- ALT-tekst toevoegen die bij de gebruiker het gevoel aanwakkert dat je wilt bereiken
 
 ## Bronnen
 

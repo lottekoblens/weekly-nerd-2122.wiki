@@ -9,7 +9,7 @@ Léonie is directeur van TetraLogical; een lid van de W3C Advisory Board; co-voo
 
 ## Wat vertelde Léonie?
 
-Léonie vertelde dat het dus lastig is om een website goed te kunnen gebruiken met een screen reader, omdat sommige dingen bijvoorbeeld raar worden voorgelezen of omdat dingen niet goed toegankelijk zijn.
+Léonie vertelde dat het dus anders is om een website goed te kunnen gebruiken met een screen reader, omdat sommige dingen bijvoorbeeld raar worden voorgelezen of omdat dingen niet goed toegankelijk zijn. Verder vertelde zij dat er ook eenvoudige dingen zijn om toe te voegen, zoals een goede ALT-tekst bij een afbeelding. Door een goede ALT-tekst toe te voegen, kan je hetzelfde bereiken met de afbeelding als wanneer men deze zou zien. Maar wat is dan een goede ALT-tekst? Een goede ALT-tekst beschrijft waarom een afbeelding daar is en wat het probeert te doen. De afbeelding is er om bij de gebruiker een bepaald gevoel aan te wakkeren, probeer dat ook over te brengen via de ALT-tekst.
 
 ## Larissa
 

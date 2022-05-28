@@ -3,6 +3,7 @@ Léonie Watson kwam langs om een talk te geven over toegankelijk op het web voor
 
 ### Trainingsschema Larissa
 
+Later in de minor heb ik een opdracht gedaan voor Larissa. Zij ziet nog maar 1% en maakt daarom gebruik van een screen reader. Ze is topsportster en maakt daarbij gebruik van trainingsschema's. Deze trainingsschema's waren voor haar niet te gebruiken, omdat je van deze de kleuren moest kunnen zien om het schema te kunnen begrijpen. Daarom ben ik daarmee aan de slag gegaan en heb ik zelf ontdekt hoe lastig het is om een website te gebruiken met een screen reader. Echter kwam ik erachter dat je bijvoorbeeld door het toevoegen van een tabindex aan een HTML-element, je het gebruik van je website al kan vergemakkelijken.
 
 
 ### Verbeteringen

@@ -2,5 +2,5 @@ In deze wiki vind je artikelen die ik heb geschreven over onderwerpen die tijden
 
 ## Artikelen
 * [Artikel 1, toegankelijkheid](https://github.com/lottekoblens/weekly-nerd-2122/wiki/Toegankelijkheid)
-* [Artikel 2, TypeScript]()
+* [Artikel 2, TypeScript](https://github.com/lottekoblens/weekly-nerd-2122/wiki/TypeScript)
 * [Artikel 3,]()

@@ -11,6 +11,8 @@ Léonie is directeur van TetraLogical; een lid van de W3C Advisory Board; co-voo
 
 Léonie vertelde dat het dus anders is om een website goed te kunnen gebruiken met een screen reader, omdat sommige dingen bijvoorbeeld raar worden voorgelezen of omdat dingen niet goed toegankelijk zijn. Verder vertelde zij dat er ook eenvoudige dingen zijn om toe te voegen, zoals een goede ALT-tekst bij een afbeelding. Door een goede ALT-tekst toe te voegen, kan je hetzelfde bereiken met de afbeelding als wanneer men deze zou zien. Maar wat is dan een goede ALT-tekst? Een goede ALT-tekst beschrijft waarom een afbeelding daar is en wat het probeert te doen. De afbeelding is er om bij de gebruiker een bepaald gevoel aan te wakkeren, probeer dat ook over te brengen via de ALT-tekst.
 
+Tevens vertelde zij dat er ook dingen zijn die je niet kan verbeteren. Bepaalde nummer noteringen worden namelijk door de screen reader op een aparte manier voorgelezen en daar kan je niks aan veranderen, de mensen die een screen reader gebruiken weten dat dit vaak voorkomt.
+
 ## Larissa
 
 Later in de minor heb ik een opdracht gedaan voor Larissa. Zij ziet nog maar 1% en maakt daarom gebruik van een screen reader. Ze is topsportster en maakt daarbij gebruik van trainingsschema's. Deze trainingsschema's waren voor haar niet te gebruiken, omdat je van deze de kleuren moest kunnen zien om het schema te kunnen begrijpen. Daarom ben ik daarmee aan de slag gegaan en heb ik zelf ontdekt hoe lastig het is om een website te gebruiken met een screen reader. Echter kwam ik erachter dat je bijvoorbeeld door het toevoegen van een tabindex aan een HTML-element, je het gebruik van je website al kan vergemakkelijken.

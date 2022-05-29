@@ -29,6 +29,7 @@ Tijdens de weekly nerd van Léonie Watson en het werken met Larissa ben ik tot e
 - Gebruik header, nav, main en footer elementen.
 - ALT-tekst toevoegen die bij de gebruiker het gevoel aanwakkert dat je wilt bereiken.
 - Geef de gebruiker feedback als ze iets hebben gedaan en zorg dat deze feedback niet alleen visueel is maar dat je het ook ontvangt als je met een screen reader door de site heen gaat.
+- Velden van een formulier moeten altijd een label hebben.
 
 ## Bronnen
 

@@ -36,7 +36,7 @@ In TypeScript vertel je als het ware wat een variabele voor type is. Dat doe je 
     name: string
   };
 ```
-Door bovenstaande uit te voeren zeg je bijvoorbeeld dat variabele a een nummer moet zijn. Als je dan een string wil toevoegen aan deze variabele dan krijg je dus in je editor al een error.
+Door bovenstaande uit te voeren zeg je bijvoorbeeld dat variabele a een nummer moet zijn. Als je dan een string wil toevoegen aan deze variabele dan krijg je dus in je editor al een error. Dit voorkomt dat je bepaalde fouten laat staan in je code en het dus gaat runnen op de website. Hiermee van je al veel fouten af.
 
 Hetzelfde kun je doen voor functies:
 ```ts
@@ -52,6 +52,7 @@ Hetzelfde kun je doen voor functies:
   // Function that takes a person parameter (object with id: string and name: string), and returns nothing
   let d: (person:{id:string, name:string}) => void
 ```
+En zo kan je dat ook doen voor objecten. Deze objecten kan je dan steeds hergebruiken en hiermee zorg je dan dat je niet ineens bij een bepaalde value iets geks kan invullen.
 
 ```ts
 export type Employee = {name: string, age: number, city: string, interests: string[]};

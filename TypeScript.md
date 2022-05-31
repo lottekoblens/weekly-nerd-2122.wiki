@@ -1,3 +1,7 @@
 ## TypeScript
 
-During the weekly mingle we had a little course about TypeScript when we went to visit Label A.
+Met de Weekly Mingle hebben we een kleine workshop gehad over TypeScript bij Label A.
+
+## Wat is TypeScript?
+
+TypeScript is een strikte versie van JavaScript. Het voegt typing en objectgeoriënteerd programmeren toe.

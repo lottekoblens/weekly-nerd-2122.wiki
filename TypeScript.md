@@ -37,3 +37,18 @@ In TypeScript vertel je als het ware wat een variabele voor type is. Dat doe je 
   };
 ```
 Door bovenstaande uit te voeren zeg je bijvoorbeeld dat variabele a een nummer moet zijn. Als je dan een string wil toevoegen aan deze variabele dan krijg je dus in je editor al een error.
+
+Hetzelfde kun je doen voor functies:
+```ts
+  // Function that returns a string
+  let a: () => string;
+
+  // Function that takes a string parameter, and returns a string
+  let b: (parameter: string) => string;
+
+  // Function without parameters that returns nothing (void)
+  let c: () => void;
+
+  // Function that takes a person parameter (object with id: string and name: string), and returns nothing
+  let d: (person:{id:string, name:string}) => void
+```

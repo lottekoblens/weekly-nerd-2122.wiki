@@ -36,3 +36,4 @@ In TypeScript vertel je als het ware wat een variabele voor type is. Dat doe je 
     name: string
   };
 ```
+Door bovenstaande uit te voeren zeg je bijvoorbeeld dat variabele a een nummer moet zijn. Als je dan een string wil toevoegen aan deze variabele dan krijg je dus in je editor al een error.

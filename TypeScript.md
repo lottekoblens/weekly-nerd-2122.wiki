@@ -9,3 +9,30 @@ Met de Weekly Mingle hebben we een kleine workshop gehad over TypeScript bij Lab
 TypeScript is een strikte versie van JavaScript. Het voegt typing en objectgeoriënteerd programmeren toe. TypeScript vangt fouten al op in de editor, waardoor deze niet pas tevoorschijn komen wanneer je je website runt en je ze dus eerder kunt afvangen. Met TypeScript beschrijf je de vorm van objecten en functies, zodat hieraan niet de verkeerde vorm kan worden toegevoegd, waardoor er dan dingen fout zouden gaan.
 
 ## Hoe werkt TypeScript?
+
+In TypeScript vertel je als het ware wat een variabele voor type is. Dat doe je op de volgende manier: 
+
+```ts
+  let a: number;
+
+  // string
+  let b: string;
+
+  // boolean
+  let c: boolean;
+
+  // undefined
+  let d: undefined;
+
+  // null
+  let e: null;
+
+  // Array of strings
+  let f: string[];
+
+  // Object with properties 'id' and 'name' and value of type string
+  let g:{
+    id: string,
+    name: string
+  };
+```

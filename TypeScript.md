@@ -52,3 +52,15 @@ Hetzelfde kun je doen voor functies:
   // Function that takes a person parameter (object with id: string and name: string), and returns nothing
   let d: (person:{id:string, name:string}) => void
 ```
+
+```ts
+export type Employee = {name: string, age: number, city: string, interests: string[]};
+
+export function exercise0301() {
+  const employee:Employee = {
+    name: 'Timothy',
+    age: 25,
+    city: 'Amsterdam',
+    interests: ['React', 'Gatsby'],
+  };
+```

@@ -16,7 +16,7 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
   Bij Triple maken ze gebruik van REACT en NEXT.js. Dit zijn frameworks waarmee applicaties/websites gebouwd kunnen worden. 
 * TypeScript
 
-  <img src="" width="100"> 
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/640px-Typescript_logo_2020.svg.png" width="100"> 
 
   Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel]()).
 * ESLint en Prettier
@@ -54,4 +54,4 @@ Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog gete
 * Prettier. (z.d.). Prettier · Opinionated Code Formatter. Geraadpleegd op 10 juni 2022, van https://prettier.io/
 * Wikipedia-bijdragers. (2021, 31 december). React. Wikipedia. Geraadpleegd op 10 juni 2022, van https://nl.wikipedia.org/wiki/React
 * Wikipedia contributors. (2022, 30 mei). Next.js. Wikipedia. Geraadpleegd op 10 juni 2022, van https://en.wikipedia.org/wiki/Next.js
-* 
+* Wikipedia-bijdragers. (2022, 13 januari). TypeScript. Wikipedia. Geraadpleegd op 10 juni 2022, van https://nl.wikipedia.org/wiki/TypeScript

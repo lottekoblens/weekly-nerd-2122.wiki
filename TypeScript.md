@@ -8,7 +8,11 @@ Met de Weekly Mingle hebben we een kleine workshop gehad over TypeScript bij Lab
 
 TypeScript is een strikte versie van JavaScript. Het voegt typing en objectgeoriënteerd programmeren toe. TypeScript vangt fouten al op in de editor, waardoor deze niet pas tevoorschijn komen wanneer je je website runt en je ze dus eerder kunt afvangen. Met TypeScript beschrijf je de vorm van objecten en functies, zodat hieraan niet de verkeerde vorm kan worden toegevoegd, waardoor er dan dingen fout zouden gaan.
 
+Before you can use Typescript you have to download it through npm and the terminal. Writing down the following command in the terminal ensures Typescript is downloaded in your project. npm install typescript. Code written in Typescript can't be interpreted by web browsers. Before communicating with the web browser the code is getting compiled to Javascript. Typescript after compiling is available in any browser.
+
 ## Hoe werkt TypeScript?
+
+Voordat je TypeScript daadwerkelijk kan gebruiken moet je deze eerst downloaden. Dit doe je door in de terminal het volgende uit te voeren: ```npm install typescript```. TypeScript is wel een taal die niet gelezen kan worden door de browsers. Dit is dan ook de reden dat TypeScript wordt omgezet naar JavaScript voordat het naar de browser wordt gestuurd. Zodat dit dus door elke browser gewoon gelezen kan worden.
 
 In TypeScript vertel je als het ware wat een variabele voor type is. Dat doe je op de volgende manier: 
 

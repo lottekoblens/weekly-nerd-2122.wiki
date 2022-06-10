@@ -16,6 +16,11 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
 * Webpack/Vite. Aan het eind van een project maken ze nog gebruik van Webpack of Vite. Hiermee zorg je er namelijk voor dat je de grootte van je code verkleint. Dit zorgt er dan weer voor dat de website sneller wordt en daarbij dus dat de performance beter wordt.
 * Babel. Verder gebruiken ze nog Babel om ervoor te zorgen dat browsers die geen ES6 ondersteunen wel jouw code kunnen lezen. De code wordt namelijk omgezet naar een versie die oudere browsers ook nog kunnen lezen.
 
+### Omgevingen
+
+Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog getest moeten worden en moeten worden goedgekeurd door de klant is het van belang om meerdere omgevingen te hebben. Daarom hebben ze bij Triple meerdere omgevingen. Aanpassingen komen bijvoorbeeld op de DEV omgeving en zijn de bekijken door collega's en door de klant via bijvoorbeeld dev.<naam-project>. Dit is dan een omgeving die je alleen via die link kan bekijken en die niet echt live staat. Pas wanneer alle aanpassingen zijn getest en gecontroleerd worden deze naar de live omgeving gezet.
+
 ### Bronnen: 
 * Mepschen, C. (z.d.). ChanelZM - Overview. GitHub. Geraadpleegd op 10 juni 2022, van https://github.com/ChanelZM
 * W3schools. (z.d.). Sass Introduction. Geraadpleegd op 10 juni 2022, van https://www.w3schools.com/sass/sass_intro.php
+* Babel. (z.d.). Babel · The compiler for next generation JavaScript. Geraadpleegd op 10 juni 2022, van https://babeljs.io/

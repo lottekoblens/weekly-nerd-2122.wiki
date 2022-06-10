@@ -69,3 +69,5 @@ export function exercise0301() {
     interests: ['React', 'Gatsby'],
   };
 ```
+
+Het nadeel aan TypeScript kan wel zijn dat je langer bezig bent met de code schrijven, omdat je dus eerst moet zeggen wat voor type iets is. 

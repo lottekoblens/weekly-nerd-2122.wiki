@@ -9,11 +9,27 @@ Chanel Mepschen is een frontend developer bij het digitale bedrijf Triple. Chane
 Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit geldt voor ieder project. NPM is er voor het installeren van packages en worden op deze manier geïnstalleerd: ```npm install <name-package>```. GIT is er voor het pushen van de code die je hebt geschreven naar Github. Github gebruiken ze daar namelijk voor de projecten en dit is handig omdat je hier verschillende branches kan aanmaken en omdat de versie geschiedenis wordt bijgehouden. Zo kan je altijd terugvallen op een oude versie wanneer er iets stuk is gegaan. 
 
 ### De setup
-* REACT/NEXT.js. Bij Triple maken ze gebruik van REACT en NEXT.js. Dit zijn frameworks waarmee applicaties/websites gebouwd kunnen worden. 
-* TypeScript. Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel]()).
-* ESLint en Prettier. Om ervoor te zorgen dat het formatting e.d. bij iedereen binnen Triple gelijk is, maken ze gebruik van ESLint en Prettier. Hiermee kan je namelijk zelf instellen hoe je code eruit moet zien, of er bijvoorbeeld wel of geen ; worden neergezet en of er voor spacing gebruik wordt gemaakt van spaces of tabs. ESLint en Prettier passen de code dan helemaal aan naar hoe dat is ingesteld.
-* Sass. Sass gebruiken ze bij Triple om de styling mee te schrijven. In Sass kan je namelijk dingen gebruiken die in CSS niet bestaan, zoals variabelen, geneste regels, mixins, imports, overerving, ingebouwde functies en nog meer. Met Sass maak je het dus makkelijk om de code voor de styling te schrijven.
-* Webpack/Vite. 
+* REACT/NEXT.js
+ 
+  <img src="" width="100"> 
+
+  Bij Triple maken ze gebruik van REACT en NEXT.js. Dit zijn frameworks waarmee applicaties/websites gebouwd kunnen worden. 
+* TypeScript
+
+  <img src="" width="100"> 
+
+  Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel]()).
+* ESLint en Prettier
+
+  <img src="" width="100"><img src="" width="100"> 
+
+  Om ervoor te zorgen dat het formatting e.d. bij iedereen binnen Triple gelijk is, maken ze gebruik van ESLint en Prettier. Hiermee kan je namelijk zelf instellen hoe je code eruit moet zien, of er bijvoorbeeld wel of geen ; worden neergezet en of er voor spacing gebruik wordt gemaakt van spaces of tabs. ESLint en Prettier passen de code dan helemaal aan naar hoe dat is ingesteld.
+* Sass
+
+  <img src="https://sass-lang.com/assets/img/logos/logo-b6e1ef6e.svg" width="100">
+
+  Sass gebruiken ze bij Triple om de styling mee te schrijven. In Sass kan je namelijk dingen gebruiken die in CSS niet bestaan, zoals variabelen, geneste regels, mixins, imports, overerving, ingebouwde functies en nog meer. Met Sass maak je het dus makkelijk om de code voor de styling te schrijven.
+* Webpack/Vite
 
   <img src="https://webpack.js.org/site-logo.1fcab817090e78435061.svg" width="100"><img src="https://vitejs.dev/logo.svg" width="100">
 

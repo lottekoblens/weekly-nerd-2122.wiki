@@ -4,12 +4,14 @@ Rian Rietveld is langs gekomen tijdens de weekly nerd om te vertellen over hoe j
 
 ### Tips:
 1. Consistente navigatie en indeling
-    - menu altijd op dezelfde plek - gebruik een duidelijke titel op elke pagina, waar gaat dit over
+    - menu altijd op dezelfde plek 
+   - gebruik een duidelijke titel op elke pagina, waar gaat dit over
 2. Leg icoontjes uit 
-   - zoals hamburger zet er menu bij - filter: zet er filter bij
+   - zoals hamburger zet er menu bij 
+   - filter: zet er filter bij
 3. Animaties 
-   Geef mensen zoveel mogelijk rust op je pagina zodat mensen kunnen bereiken waarvoor ze gekomen zijn op je website - zorg dat de gebruiker 
-   kan kiezen om de animatie uit te zetten
+   - Geef mensen zoveel mogelijk rust op je pagina zodat mensen kunnen bereiken waarvoor ze gekomen zijn op je website 
+   - zorg dat de gebruiker kan kiezen om de animatie uit te zetten
 4. Maak je tekst leesbaar
     - zet niet in all caps
     - gebruik kopjes, subkopjes en korte paragrafen, geef ruimte aan tekst 

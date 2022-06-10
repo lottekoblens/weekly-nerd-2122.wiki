@@ -1,6 +1,6 @@
 ## TypeScript
 
-Met de Weekly Mingle hebben we een kleine workshop gehad over TypeScript bij Label A.
+Met de Weekly Mingle hebben we een kleine workshop gehad over TypeScript bij Label A. De workshop werd gegeven door twee medewerkers van Label A die zelf ook allebei de minor web design en development hebben gevolgd. Tijdens het kennismaken vertelde ze veel over het bedrijf en hoe ze daar te werk gaan. Maar daarna begonnen ze te vertellen over TypeScript. Ze zeiden dat TypeScript eigenlijk wel bij elke digital agency wordt gebruikt en dat het dus goed is dat we daarmee kennis zouden maken. Ik had zelf echt nog nooit met TypeScript gewerkt en wist dus ook niet zo goed wat ik kon verwachten, maar ik heb veel van de mini workshop geleerd.
 
 <img src="https://github.com/lottekoblens/weekly-nerd-2122/blob/master/images/typescript.png" width="650">
 
@@ -70,3 +70,5 @@ export function exercise0301() {
 
 Het nadeel aan TypeScript kan wel zijn dat je langer bezig bent met de code schrijven, omdat je dus eerst moet zeggen wat voor type iets is en je pas daarna de variabele bijvoorbeeld kan gebruiken. 
 Maar aan de andere kant kan het je ook veel tijd schelen, omdat je errors dus al vroeg kan afvangen en niet later nog hoeft te gaan debuggen als je in de console pas ziet dat er een error is.  
+
+Wat ook het mooie is van TypeScript is dat je als het ware een soort van componenten maakt die je in de hele applicatie/website kan hergebruiken. Dit zorgt ervoor dat je minder code hoeft te schrijven en dat je dus minder fouten maakt. 

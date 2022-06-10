@@ -11,7 +11,7 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
 ### De setup
 * REACT/NEXT.js
  
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/React.svg/1200px-React.svg.png" width="100"> 
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/React.svg/1200px-React.svg.png" width="100">   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Nextjs-logo.svg/1200px-Nextjs-logo.svg.png" width="100">
 
   Bij Triple maken ze gebruik van REACT en NEXT.js. Dit zijn frameworks waarmee applicaties/websites gebouwd kunnen worden. 
 * TypeScript
@@ -53,4 +53,5 @@ Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog gete
 * ESLint. (z.d.). ESLint. Geraadpleegd op 10 juni 2022, van https://eslint.org/
 * Prettier. (z.d.). Prettier · Opinionated Code Formatter. Geraadpleegd op 10 juni 2022, van https://prettier.io/
 * Wikipedia-bijdragers. (2021, 31 december). React. Wikipedia. Geraadpleegd op 10 juni 2022, van https://nl.wikipedia.org/wiki/React
-*
+* Wikipedia contributors. (2022, 30 mei). Next.js. Wikipedia. Geraadpleegd op 10 juni 2022, van https://en.wikipedia.org/wiki/Next.js
+* 

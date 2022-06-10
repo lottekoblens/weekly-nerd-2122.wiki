@@ -4,10 +4,18 @@ Chanel Mepschen is een frontend developer bij het digitale bedrijf Triple. Chane
 
 <img src="https://avatars.githubusercontent.com/u/8983611?v=4" width="350">
 
-### De opzet
+### Het begin van een project
 
-Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit geldt voor ieder project. NPM is er voor het installeren van packages en worden op deze manier geïnstalleerd: ```npm insall <name-package>```. GIT is er voor het pushen van de code die je hebt geschreven naar Github. Github gebruiken ze daar namelijk voor de projecten en dit is handig omdat je hier verschillende branches kan aanmaken en omdat de versie geschiedenis wordt bijgehouden. Zo kan je altijd terugvallen op een oude versie wanneer er iets stuk is gegaan. 
+Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit geldt voor ieder project. NPM is er voor het installeren van packages en worden op deze manier geïnstalleerd: ```npm install <name-package>```. GIT is er voor het pushen van de code die je hebt geschreven naar Github. Github gebruiken ze daar namelijk voor de projecten en dit is handig omdat je hier verschillende branches kan aanmaken en omdat de versie geschiedenis wordt bijgehouden. Zo kan je altijd terugvallen op een oude versie wanneer er iets stuk is gegaan. 
 
+### De setup
+* REACT/NEXT.js. Bij Triple maken ze gebruik van REACT en NEXT.js. Dit zijn frameworks waarmee applicaties/websites gebouwd kunnen worden. 
+* TypeScript. Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel]()).
+* ESLint en Prettier. Om ervoor te zorgen dat het formatting e.d. bij iedereen binnen Triple gelijk is, maken ze gebruik van ESLint en Prettier. Hiermee kan je namelijk zelf instellen hoe je code eruit moet zien, of er bijvoorbeeld wel of geen ; worden neergezet en of er voor spacing gebruik wordt gemaakt van spaces of tabs. ESLint en Prettier passen de code dan helemaal aan naar hoe dat is ingesteld.
+* Sass. Sass gebruiken ze bij Triple om de styling mee te schrijven. In Sass kan je namelijk dingen gebruiken die in CSS niet bestaan, zoals variabelen, geneste regels, mixins, imports, overerving, ingebouwde functies en nog meer. Met Sass maak je het dus makkelijk om de code voor de styling te schrijven.
+* Webpack/Vite. Aan het eind van een project maken ze nog gebruik van Webpack of Vite. Hiermee zorg je er namelijk voor dat je de grootte van je code verkleint. Dit zorgt er dan weer voor dat de website sneller wordt en daarbij dus dat de performance beter wordt.
+* Babel. Verder gebruiken ze nog Babel om ervoor te zorgen dat browsers die geen ES6 ondersteunen wel jouw code kunnen lezen. De code wordt namelijk omgezet naar een versie die oudere browsers ook nog kunnen lezen.
 
 ### Bronnen: 
 * Mepschen, C. (z.d.). ChanelZM - Overview. GitHub. Geraadpleegd op 10 juni 2022, van https://github.com/ChanelZM
+* W3schools. (z.d.). Sass Introduction. Geraadpleegd op 10 juni 2022, van https://www.w3schools.com/sass/sass_intro.php

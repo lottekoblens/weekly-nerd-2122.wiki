@@ -70,4 +70,5 @@ export function exercise0301() {
   };
 ```
 
-Het nadeel aan TypeScript kan wel zijn dat je langer bezig bent met de code schrijven, omdat je dus eerst moet zeggen wat voor type iets is. 
+Het nadeel aan TypeScript kan wel zijn dat je langer bezig bent met de code schrijven, omdat je dus eerst moet zeggen wat voor type iets is en je pas daarna de variabele bijvoorbeeld kan gebruiken. 
+Maar aan de andere kant kan het je ook veel tijd schelen, omdat je errors dus al vroeg kan afvangen en niet later nog hoeft te gaan debuggen als je in de console pas ziet dat er een error is.  

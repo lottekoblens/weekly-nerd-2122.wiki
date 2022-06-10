@@ -72,3 +72,5 @@ Het nadeel aan TypeScript kan wel zijn dat je langer bezig bent met de code schr
 Maar aan de andere kant kan het je ook veel tijd schelen, omdat je errors dus al vroeg kan afvangen en niet later nog hoeft te gaan debuggen als je in de console pas ziet dat er een error is.  
 
 Wat ook het mooie is van TypeScript is dat je als het ware een soort van componenten maakt die je in de hele applicatie/website kan hergebruiken. Dit zorgt ervoor dat je minder code hoeft te schrijven en dat je dus minder fouten maakt. 
+
+Al met al was deze cursus over TypeScript erg nuttig en ben ik zeker van plan om mij hier meer in te verdiepen in de toekomst.

@@ -33,3 +33,4 @@ Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog gete
 * W3schools. (z.d.). Sass Introduction. Geraadpleegd op 10 juni 2022, van https://www.w3schools.com/sass/sass_intro.php
 * Babel. (z.d.). Babel · The compiler for next generation JavaScript. Geraadpleegd op 10 juni 2022, van https://babeljs.io/
 * Webpack. (z.d.). Getting Started. Geraadpleegd op 10 juni 2022, van https://webpack.js.org/guides/getting-started/
+* Vite. (z.d.). Vite. Geraadpleegd op 10 juni 2022, van https://vitejs.dev/

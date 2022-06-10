@@ -21,7 +21,7 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
   Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel]()).
 * ESLint en Prettier
 
-  <img src="https://d33wubrfki0l68.cloudfront.net/204482ca413433c80cd14fe369e2181dd97a2a40/092e2/assets/img/logo.svg" width="100"><img src="" width="100"> 
+  <img src="https://d33wubrfki0l68.cloudfront.net/204482ca413433c80cd14fe369e2181dd97a2a40/092e2/assets/img/logo.svg" width="100"><img src="https://prettier.io/icon.png" width="100"> 
 
   Om ervoor te zorgen dat het formatting e.d. bij iedereen binnen Triple gelijk is, maken ze gebruik van ESLint en Prettier. Hiermee kan je namelijk zelf instellen hoe je code eruit moet zien, of er bijvoorbeeld wel of geen ; worden neergezet en of er voor spacing gebruik wordt gemaakt van spaces of tabs. ESLint en Prettier passen de code dan helemaal aan naar hoe dat is ingesteld.
 * Sass
@@ -51,4 +51,4 @@ Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog gete
 * Webpack. (z.d.). Getting Started. Geraadpleegd op 10 juni 2022, van https://webpack.js.org/guides/getting-started/
 * Vite. (z.d.). Vite. Geraadpleegd op 10 juni 2022, van https://vitejs.dev/
 * ESLint. (z.d.). ESLint. Geraadpleegd op 10 juni 2022, van https://eslint.org/
-* 
+* Prettier. (z.d.). Prettier · Opinionated Code Formatter. Geraadpleegd op 10 juni 2022, van https://prettier.io/

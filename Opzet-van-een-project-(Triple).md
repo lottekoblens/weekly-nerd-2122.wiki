@@ -15,7 +15,7 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
 * Sass. Sass gebruiken ze bij Triple om de styling mee te schrijven. In Sass kan je namelijk dingen gebruiken die in CSS niet bestaan, zoals variabelen, geneste regels, mixins, imports, overerving, ingebouwde functies en nog meer. Met Sass maak je het dus makkelijk om de code voor de styling te schrijven.
 * Webpack/Vite. 
 
-  <img src="https://webpack.js.org/site-logo.1fcab817090e78435061.svg" width="100">
+  <img src="https://webpack.js.org/site-logo.1fcab817090e78435061.svg" width="100"><img src="https://vitejs.dev/logo.svg" width="100">
 
   Aan het eind van een project maken ze nog gebruik van Webpack of Vite. Hiermee zorg je er namelijk voor dat je de grootte van je code verkleint. Dit zorgt er dan weer voor dat de website sneller wordt en daarbij dus dat de performance beter wordt.
 * Babel 

@@ -13,8 +13,16 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
 * TypeScript. Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel]()).
 * ESLint en Prettier. Om ervoor te zorgen dat het formatting e.d. bij iedereen binnen Triple gelijk is, maken ze gebruik van ESLint en Prettier. Hiermee kan je namelijk zelf instellen hoe je code eruit moet zien, of er bijvoorbeeld wel of geen ; worden neergezet en of er voor spacing gebruik wordt gemaakt van spaces of tabs. ESLint en Prettier passen de code dan helemaal aan naar hoe dat is ingesteld.
 * Sass. Sass gebruiken ze bij Triple om de styling mee te schrijven. In Sass kan je namelijk dingen gebruiken die in CSS niet bestaan, zoals variabelen, geneste regels, mixins, imports, overerving, ingebouwde functies en nog meer. Met Sass maak je het dus makkelijk om de code voor de styling te schrijven.
-* Webpack/Vite. Aan het eind van een project maken ze nog gebruik van Webpack of Vite. Hiermee zorg je er namelijk voor dat je de grootte van je code verkleint. Dit zorgt er dan weer voor dat de website sneller wordt en daarbij dus dat de performance beter wordt.
-* Babel. Verder gebruiken ze nog Babel om ervoor te zorgen dat browsers die geen ES6 ondersteunen wel jouw code kunnen lezen. De code wordt namelijk omgezet naar een versie die oudere browsers ook nog kunnen lezen.
+* Webpack/Vite. 
+
+  <img src="https://webpack.js.org/site-logo.1fcab817090e78435061.svg" width="100">
+
+  Aan het eind van een project maken ze nog gebruik van Webpack of Vite. Hiermee zorg je er namelijk voor dat je de grootte van je code verkleint. Dit zorgt er dan weer voor dat de website sneller wordt en daarbij dus dat de performance beter wordt.
+* Babel 
+  
+  <img src="https://d33wubrfki0l68.cloudfront.net/7a197cfe44548cc1a3f581152af70a3051e11671/78df8/img/babel.svg" width="100">
+
+  Verder gebruiken ze nog Babel om ervoor te zorgen dat browsers die geen ES6 ondersteunen wel jouw code kunnen lezen. De code wordt namelijk omgezet naar een versie die oudere browsers ook nog kunnen lezen.
 
 ### Omgevingen
 
@@ -24,3 +32,4 @@ Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog gete
 * Mepschen, C. (z.d.). ChanelZM - Overview. GitHub. Geraadpleegd op 10 juni 2022, van https://github.com/ChanelZM
 * W3schools. (z.d.). Sass Introduction. Geraadpleegd op 10 juni 2022, van https://www.w3schools.com/sass/sass_intro.php
 * Babel. (z.d.). Babel · The compiler for next generation JavaScript. Geraadpleegd op 10 juni 2022, van https://babeljs.io/
+* Webpack. (z.d.). Getting Started. Geraadpleegd op 10 juni 2022, van https://webpack.js.org/guides/getting-started/

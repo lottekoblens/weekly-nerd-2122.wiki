@@ -18,7 +18,7 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
 
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/640px-Typescript_logo_2020.svg.png" width="100"> 
 
-  Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel]()).
+  Ze maken ook gebruik van TypeScript, omdat je hiermee snel errors afvangt (meer hierover in [dit artikel](https://github.com/lottekoblens/weekly-nerd-2122/wiki/TypeScript)).
 * ESLint en Prettier
 
   <img src="https://d33wubrfki0l68.cloudfront.net/204482ca413433c80cd14fe369e2181dd97a2a40/092e2/assets/img/logo.svg" width="100"><img src="https://prettier.io/icon.png" width="100"> 

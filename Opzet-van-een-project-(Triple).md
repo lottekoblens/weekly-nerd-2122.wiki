@@ -47,6 +47,12 @@ Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog gete
 ### Hoe zou ik zelf een project opzetten? 
 
 Ik zou over het algemeen een redelijk vergelijkbare opzet gebruiken. Maar bij Triple gebruiken ze ook tools e.d. waar ik zelf nog geen ervaring heb, dus daar kan ik nog niet over zeggen of ik dat prettig vind om te gebruiken of niet.
+Ik zou zelf ook Github gebruiken om mijn project op te zetten en daarbij is het handig om in branches te werken (dit doe ik zelf nu nog te weinig). Daarbij vind ik het gebruik van React ook fijn, omdat de opzet van je project daarmee makkelijk kan worden gedaan en je componenten makkelijk kan hergebruiken. TypeScript heb ik bij een Weekly Mingle mee kennis gemaakt en het lijkt mij een hele goede toevoeging aan mijn projecten, aangezien je er al veel eerder errors mee kunt afvangen. Dit is dan iets wat ik in de toekomst zeker wil gaan gebruiken. 
+
+Verder maak ik nu al gebruik van Prettier in mijn projecten.
+Sass, Webpack en Babel heb ik nog helemaal geen ervaring mee en dit lijken mij zeker handige dingen om toe te voegen aan projecten, maar omdat ik hier nog geen ervaring mee heb zou ik daar eerst eens mee moeten gaan oefenen om te kijken of dat voor mij ook goed werkt. Maar ik denk dat ik Babel zeker wel ga toevoegen aan mijn projecten, omdat dit ervoor zorgt dat alle browsers je JavaScript code kunnen lezen. 
+
+Al met al heb ik tijdens deze weekly nerd kennis gemaakt met nieuwe tools. Deze tools wil ik zelf zeker gaan uittesten, omdat ik denk dat dit goede toevoegingen zullen zijn voor mijn projecten in de toekomst.
 
 ### Bronnen: 
 * Mepschen, C. (z.d.). ChanelZM - Overview. GitHub. Geraadpleegd op 10 juni 2022, van https://github.com/ChanelZM

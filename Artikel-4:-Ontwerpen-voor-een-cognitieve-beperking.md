@@ -4,7 +4,14 @@ Rian Rietveld kwam tijdens de weekly nerd vertellen over het ontwerpen voor een 
 
 ## Wat zijn nou eigenlijk cognitieve beperkingen?
 
-Rian Rietveld vertelde dat cognitieve beperkingen momenten of handicaps zijn waarbij je hersenen anders werken. Een aantal voorbeelden zijn:  
+Rian Rietveld vertelde dat cognitieve beperkingen momenten of handicaps zijn waarbij je hersenen anders werken. Een aantal voorbeelden zijn: 
+
+* ADHD, hierdoor ben je vaak heel erg snel afgeleid en vind je het moeilijk om overzicht te houden
+* Dyslexie, doordat je met dyslexie moeite hebt om te lezen, kost dit meer tijd. Daarom vinden mensen met dyslexie het vaak fijner als de teksten voor hun worden voorgelezen.
+* Autisme, iemand met autisme heeft meer behoefte aan structuur en is vaak wat minder sociaal en heeft moeite met veranderingen
+* Angststoornis, iemand met een angststoornis is vaak erg bang om fouten te maken en geven daardoor vaak op als ze het idee hebben dat ze iets niet op de juiste manier kunnen doen
+* Andere stoornissen, iedereen heeft wel eens te maken met een tijdelijke handicap. Denk hierbij aan een kater
+ 
 
 Door de presentatie heen gaf Rian Rietveld veel tips om zo goed mogelijk te kunnen ontwerpen voor mensen met een cognitieve beperking. 
 

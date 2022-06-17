@@ -26,7 +26,7 @@ Er zijn veel dingen waar je rekening mee moet houden. Rian Rietveld heeft daar t
   - Gebruik een duidelijke titel op elke pagina, waar gaat dit over
 2. **Leg icoontjes uit **
   - Bijvoorbeeld bij een hamburger menu, dat je de tekst menu erbij zet
-   - Bij een filter, zet er de tekst filter bij
+- Bij een filter, zet er de tekst filter bij
 3. **Animaties **
   - Geef mensen zoveel mogelijk rust op je pagina zodat mensen kunnen bereiken waarvoor ze gekomen zijn op je website
 - Zorg dat de gebruiker kan kiezen om de animatie uit te zetten

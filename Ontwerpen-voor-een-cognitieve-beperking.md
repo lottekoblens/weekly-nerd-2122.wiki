@@ -21,23 +21,23 @@ Rian Rietveld vertelde dat cognitieve beperkingen momenten of handicaps zijn waa
 Er zijn veel dingen waar je rekening mee moet houden. Rian Rietveld heeft daar tijdens de presentatie veel over verteld en dat heb ik opgeschreven in de volgende tips:
 
 ### Tips:
-**1. Consistente navigatie en indeling **
+1. **Consistente navigatie en indeling **
   - Menu altijd op dezelfde plek 
   - Gebruik een duidelijke titel op elke pagina, waar gaat dit over
-**2. Leg icoontjes uit **
+2. **Leg icoontjes uit **
   - Bijvoorbeeld bij een hamburger menu, dat je de tekst menu erbij zet
    - Bij een filter, zet er de tekst filter bij
-**3. Animaties **
+3. **Animaties **
   - Geef mensen zoveel mogelijk rust op je pagina zodat mensen kunnen bereiken waarvoor ze gekomen zijn op je website
    - Zorg dat de gebruiker kan kiezen om de animatie uit te zetten
-**4. Maak je tekst leesbaar **
+4. **Maak je tekst leesbaar **
   - Zet niks in all caps 
   - Gebruik kopjes, subkopjes en korte paragrafen
   - Geef ruimte aan tekst  
   - Maak content ook visueel
-**5. Maak contact opnemen zo makkelijk mogelijk **
+5. **Maak contact opnemen zo makkelijk mogelijk **
   - Opbellen is eng, bied alternatieven aan. Telefoonnummer, e-mailadres en contactformulier
-**6. Formulieren **
+6. **Formulieren **
   - Verberg het label niet bij het veld. Zet het label er altijd boven 
   - Zet bij elkaar wat bij elkaar hoort (proximity) 
   - Zeg hoeveel stappen het formulier heeft en vertel de gebruiker waar hij is 

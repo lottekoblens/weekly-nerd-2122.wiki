@@ -4,6 +4,8 @@ Rian Rietveld kwam tijdens de weekly nerd vertellen over het ontwerpen voor een 
 
 ## Wat zijn nou eigenlijk cognitieve beperkingen?
 
+Rian Rietveld vertelde dat cognitieve beperkingen momenten of handicaps zijn waarbij je hersenen anders werken. Een aantal voorbeelden zijn:  
+
 Door de presentatie heen gaf Rian Rietveld veel tips om zo goed mogelijk te kunnen ontwerpen voor mensen met een cognitieve beperking. 
 
 ### Tips:

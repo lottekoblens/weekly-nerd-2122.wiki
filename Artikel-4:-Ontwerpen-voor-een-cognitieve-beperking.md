@@ -1,6 +1,6 @@
 ## Ontwerpen voor een cognitieve beperking 
 
-Rian Rietveld kwam tijdens de weekly nerd vertellen over het ontwerpen voor een cognitieve beperking. 
+Rian Rietveld kwam tijdens de weekly nerd vertellen over het ontwerpen voor een cognitieve beperking. Zij vertelde dat eigenlijk iedereen wel een cognitieve beperking kan hebben. Dit hoeft niet altijd aanwezig te zijn, maar kan op sommige momenten wel voorkomen.
 
 
 Door de presentatie heen gaf Rian Rietveld veel tips om zo goed mogelijk te kunnen ontwerpen voor mensen met een cognitieve beperking. 

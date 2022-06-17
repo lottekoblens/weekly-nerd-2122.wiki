@@ -29,7 +29,7 @@ Er zijn veel dingen waar je rekening mee moet houden. Rian Rietveld heeft daar t
    - Bij een filter, zet er de tekst filter bij
 3. **Animaties **
   - Geef mensen zoveel mogelijk rust op je pagina zodat mensen kunnen bereiken waarvoor ze gekomen zijn op je website
-   - Zorg dat de gebruiker kan kiezen om de animatie uit te zetten
+- Zorg dat de gebruiker kan kiezen om de animatie uit te zetten
 4. **Maak je tekst leesbaar **
   - Zet niks in all caps 
   - Gebruik kopjes, subkopjes en korte paragrafen

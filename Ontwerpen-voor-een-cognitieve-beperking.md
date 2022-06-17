@@ -1,5 +1,7 @@
 ## Ontwerpen voor een cognitieve beperking 
 
+<img src="https://rianrietveld.com/wp-content/uploads/sites/2/2018/10/wceu2015.jpg" width="650">
+
 Rian Rietveld kwam tijdens de weekly nerd vertellen over het ontwerpen voor een cognitieve beperking. Zij vertelde dat eigenlijk iedereen wel een cognitieve beperking kan hebben. Dit hoeft niet altijd aanwezig te zijn, maar kan op sommige momenten wel voorkomen.
 
 Daarbij is het idee natuurlijk dat iedereen altijd een zo goed mogelijke website wil maken. Maar wat is de definitie van een goede website? Een goede website is niet een website met de beste SEO of de nieuwste en vetste features. Een goede website is er een die door iedereen te gebruiken is.

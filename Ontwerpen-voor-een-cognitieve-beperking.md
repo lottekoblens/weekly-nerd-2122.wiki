@@ -29,3 +29,6 @@ Er zijn veel dingen waar je rekening mee moet houden. Rian Rietveld heeft daar t
 6. Formulieren - verberg het label niet bij het veld. Zet het label er altijd boven - zet bij elkaar wat bij elkaar hoort (proximity) - zeg hoeveel stappen het formulier heeft en vertel de gebruiker waar hij is - vertel wat er gebeurt als je op de submit knop drukt - zeg hoeveel tijd je nog hebt en zorg dat de gebruiker de tijd kan verlengen
 
 Als je dus rekening houdt met bovenstaande tips, dan kan je een website maken die voor iedereen zo goed mogelijk te gebruiken is. Dit zijn dan ook zeker dingen waar ik bij het maken van mijn volgende website rekening mee zal houden.
+
+## Bronnen: 
+* Rietveld, R. (2022, 26 april). Portfolio: This woman’s work. Rian Rietveld. Geraadpleegd op 17 juni 2022, van https://rianrietveld.com/portfolio-this-womans-work/

@@ -44,6 +44,10 @@ Chanel vertelt dat ze beginnen met de basics, hieronder vallen GIT en NPM, dit g
 
 Omdat aanpassingen niet direct live mogen komen te staan, maar ze eerst nog getest moeten worden en moeten worden goedgekeurd door de klant is het van belang om meerdere omgevingen te hebben. Daarom hebben ze bij Triple meerdere omgevingen. Aanpassingen komen bijvoorbeeld op de DEV omgeving en zijn de bekijken door collega's en door de klant via bijvoorbeeld dev.<naam-project>. Dit is dan een omgeving die je alleen via die link kan bekijken en die niet echt live staat. Pas wanneer alle aanpassingen zijn getest en gecontroleerd worden deze naar de live omgeving gezet.
 
+### Hoe zou ik zelf een project opzetten? 
+
+Ik zou over het algemeen een redelijk vergelijkbare opzet gebruiken. Maar bij Triple gebruiken ze ook tools e.d. waar ik zelf nog geen ervaring heb, dus daar kan ik nog niet over zeggen of ik dat prettig vind om te gebruiken of niet.
+
 ### Bronnen: 
 * Mepschen, C. (z.d.). ChanelZM - Overview. GitHub. Geraadpleegd op 10 juni 2022, van https://github.com/ChanelZM
 * W3schools. (z.d.). Sass Introduction. Geraadpleegd op 10 juni 2022, van https://www.w3schools.com/sass/sass_intro.php

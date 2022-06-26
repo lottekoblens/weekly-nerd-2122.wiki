@@ -40,6 +40,10 @@ Chanel werkt bij Triple A en vertelde over de project opzet van Triple A.
 
 Léonie Watson kwam langs om een talk te geven over toegankelijk op het web voor mensen die minder zien/tijdelijk niks zien of helemaal niks zien. Ze vertelde ons hoe lastig het eigenlijk is voor deze mensen om een website goed te kunnen gebruiken.
 
+Léonie vertelde dat het dus anders is om een website goed te kunnen gebruiken met een screen reader, omdat sommige dingen bijvoorbeeld raar worden voorgelezen of omdat dingen niet goed toegankelijk zijn. Verder vertelde zij dat er ook eenvoudige dingen zijn om toe te voegen, zoals een goede ALT-tekst bij een afbeelding. Door een goede ALT-tekst toe te voegen, kan je hetzelfde bereiken met de afbeelding als wanneer men deze zou zien. 
+
+Wat is dan een goede ALT-tekst? Een goede ALT-tekst beschrijft waarom een afbeelding daar is en wat het probeert te doen. De afbeelding is er om bij de gebruiker een bepaald gevoel aan te wakkeren, probeer dat ook over te brengen via de ALT-tekst.
+
 ### Rian Rietveld
 
 Rian Rietveld vertelde dat cognitieve beperkingen momenten of handicaps zijn waarbij je hersenen anders werken. Een aantal voorbeelden:

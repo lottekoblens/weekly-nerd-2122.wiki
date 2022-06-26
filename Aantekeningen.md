@@ -36,6 +36,18 @@ Hierbij vond hij het heel belangrijk om te luisteren naar de feedback van de men
 
 Chanel werkt bij Triple A en vertelde over de project opzet van Triple A.
 
+**De setup**
+* REACT/NEXT.js
+* TypeScript
+* ESLint en Prettier
+* Sass
+* Webpack/Vite
+* Babel
+
+**Omgevingen**
+
+Omdat aanpassingen niet gelijk live gezet kunnen worden, maar eerst getest en goedgekeurd moeten worden, maken ze bij Triple gebruik van meerdere omgevingen. Op de DEV omgeving worden aanpassingen neergezet, zodat deze getest kunnen worden en goedgekeurd kunnen worden door de klant. Als alles goed is worden de aanpassingen pas naar de live site gemigreerd. 
+
 ### Léonie Watson
 
 Léonie Watson kwam langs om een talk te geven over toegankelijk op het web voor mensen die minder zien/tijdelijk niks zien of helemaal niks zien. Ze vertelde ons hoe lastig het eigenlijk is voor deze mensen om een website goed te kunnen gebruiken.

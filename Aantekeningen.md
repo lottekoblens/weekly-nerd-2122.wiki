@@ -42,6 +42,14 @@ Léonie Watson kwam langs om een talk te geven over toegankelijk op het web voor
 
 ### Rian Rietveld
 
+Rian Rietveld vertelde dat cognitieve beperkingen momenten of handicaps zijn waarbij je hersenen anders werken. Een aantal voorbeelden:
+
+* ADHD
+* Dyslexie
+* Autisme
+* Angststoornis
+* Andere stoornissen, iedereen heeft wel eens te maken met een tijdelijke handicap. Denk hierbij aan een kater, een dag waarop je heel erg vermoeid bent of een moment waarop je erg gestresst bent.
+
 Tips:
 1. Consistente navigatie en indeling
    * menu altijd op dezelfde plek

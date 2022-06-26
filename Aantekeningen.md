@@ -76,3 +76,17 @@ Tips:
    - zeg hoeveel stappen het formulier heeft en vertel de gebruiker waar hij is 
    - vertel wat er gebeurt als je op de submit knop drukt 
    - zeg hoeveel tijd je nog hebt en zorg dat de gebruiker de tijd kan verlengen
+
+## Aantekeningen Weekly Mingles
+
+### Label A
+
+Bij label A kregen we een workshop over Typescript. Dit wordt namelijk bij veel bedrijven gebruikt en daarom is het volgens hen goed om hierover te leren. 
+
+### DEPT
+
+### De Voorhoede
+
+### Build in Amsterdam
+
+Bij Build in Amsterdam kregen we een praatje over hoe ze bij Build in Amsterdam te werk gaan en kregen we uitleg over hoe je animaties op afbeeldingen kan maken op basis van scroll. De uitleg over de animatie vond ik lastig om te volgen, omdat er best wel wat dingen werden verteld waar ik nog nooit over had gehoord. 

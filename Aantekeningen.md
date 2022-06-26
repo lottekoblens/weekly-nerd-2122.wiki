@@ -1,3 +1,15 @@
-## Aantekeningen Weekly Nerd en Mingles
+## Aantekeningen Weekly Nerds
 
-### 
+### Cyd Stumpel
+
+### Alvaro Montoro
+
+### Fenna de Wilde
+
+* Werkt momenteel bij Bakken & beack
+* Tips voor toegankelijkheid:
+  - Gebruik :focus-visible, met :focus-visible is alleen van toepassing wanneer je daadwerkelijk een visuele indicator wilt om de gebruiker te helpen om te zien waar de focus is. Met andere woorden, het kan de omtrek niet verbergen zoals :focus dat wel kan. 
+  - Media prefer reduced motion, zodat gebruikers animaties uit kunnen zetten wanneer zij deze niet willen zien. 
+  - Animeer tab
+  - Voeg altijd tekst toe aan een button met behulp van aria-label
+* Is bezig met het maken van Generative Art, kunst dat gegenereerd wordt met behulp van de computer. 

@@ -4,6 +4,12 @@
 
 ### Alvaro Montoro
 
+Alvaro Montoro maakt hele vette dingen met CSS. 
+
+Hij heeft bijvoorbeeld spellen, zoals snake gemaakt met alleen HTML en CSS. En hij heeft met CSS Homer Simpson gemaakt, super vet!
+
+Bekijk zijn [codepens](https://codepen.io/alvaromontoro/pens/showcase) voor de voorbeelden die hij tijdens de weekly nerd heeft laten zien. 
+
 ### Fenna de Wilde
 
 * Werkt momenteel bij Bakken & beack

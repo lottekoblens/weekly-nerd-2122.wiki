@@ -34,7 +34,7 @@ Hierbij vond hij het heel belangrijk om te luisteren naar de feedback van de men
 
 ### Chanel 
 
-Chanel werkt bij Triple A en vertelde over de project opzet van Triple A.
+Chanel werkt bij Triple A en vertelde over de project opzet van Triple.
 
 **De setup**
 * REACT/NEXT.js

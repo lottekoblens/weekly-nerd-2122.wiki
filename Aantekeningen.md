@@ -2,6 +2,10 @@
 
 ### Cyd Stumpel
 
+Cyd is frontend developer. Zij liet tijdens de weekly nerd websites zien waar zij aan had gewerkt. Hierbij vertelde ze dat je als frontend developer veel moet overleggen met de designers, omdat de designers soms dingen ontwerpen die niet mogelijk zijn of er zijn dingen die beter op een andere manier gemaakt kunnen worden. Verder is het ook zo dat bepaalde interacties niet ontworpen worden door designers, maar dat je daar als frontend developer zelf juist nog dingen voor kan bedenken en uitwerken. 
+
+Cyd is tevens ook jurylid bij Awwwards. Daarbij beoordeeld zij ingestuurde websites. Hierbij gaat het erom dat de beste innovatieve website erkend wordt. 
+
 ### Alvaro Montoro
 
 Alvaro Montoro maakt hele vette dingen met CSS. 
@@ -31,6 +35,10 @@ Krijn Hoetmer is frontend en backend developer. En hij houdt erg van badmintonne
 Hierbij vond hij het heel belangrijk om te luisteren naar de feedback van de mensen van de badminton vereniging. Hierdoor blijft hij het continu verbeteren. Daarbij vertelde hij dan ook dat een app eigenlijk nooit af is, maar dat het doorontwikkelen ervan soms wel lastig kan zijn.
 
 ### Vitaly Friedman
+
+Vitaly heeft tijdens de weekly nerd heel veel verteld. Hier zijn een aantal tips die hij heeft gegeven: 
+
+* Disable buttons bij een formulier wanneer deze nog niet volledig is ingevuld. Geef daarbij aan wat de gebruiker nog moet doen om door te kunnen gaan naar de volgende stap.
 
 ### Chanel 
 

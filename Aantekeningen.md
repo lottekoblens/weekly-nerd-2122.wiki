@@ -19,3 +19,19 @@ Bekijk zijn [codepens](https://codepen.io/alvaromontoro/pens/showcase) voor de v
   - Animeer tab
   - Voeg altijd tekst toe aan een button met behulp van aria-label
 * Is bezig met het maken van Generative Art, kunst dat gegenereerd wordt met behulp van de computer. 
+
+### Rik Schennink
+
+De Weekly nerd van Rik Schennink is niet doorgegaan. 
+
+### Krijn Hoetmer
+
+### Vitaly Friedman
+
+### Chanel 
+
+Chanel werkt bij Triple A en vertelde over de project opzet van Triple A.
+
+### Léonie Watson
+
+### Rian Rietveld

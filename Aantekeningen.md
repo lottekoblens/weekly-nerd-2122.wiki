@@ -26,6 +26,10 @@ De Weekly nerd van Rik Schennink is niet doorgegaan.
 
 ### Krijn Hoetmer
 
+Krijn Hoetmer is frontend en backend developer. En hij houdt erg van badmintonnen en kwam dan ook vertellen over een score board die hij had gemaakt voor bij zijn badminton vereniging. 
+
+Hierbij vond hij het heel belangrijk om te luisteren naar de feedback van de mensen van de badminton vereniging. Hierdoor blijft hij het continu verbeteren. Daarbij vertelde hij dan ook dat een app eigenlijk nooit af is, maar dat het doorontwikkelen ervan soms wel lastig kan zijn.
+
 ### Vitaly Friedman
 
 ### Chanel 

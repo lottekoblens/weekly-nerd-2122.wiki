@@ -81,12 +81,16 @@ Tips:
 
 ### Label A
 
-Bij label A kregen we een workshop over Typescript. Dit wordt namelijk bij veel bedrijven gebruikt en daarom is het volgens hen goed om hierover te leren. 
+Bij label A kregen we een workshop over Typescript. Dit wordt namelijk bij veel bedrijven gebruikt en daarom is het volgens hen goed om hierover te leren. Over de workshop is meer te lezen in mijn artikel hierover. 
 
 ### DEPT
 
+Bij DEPT kregen we een rondleiding door het hele pand en vertelde ze veel over het bedrijf. Het ging voornamelijk over hoe leuk de feestjes en borrels zijn bij DEPT en dat ze nog stagiaires zochten. Ik ben wel te weten gekomen dat het een heel groot bedrijf is met panden over de hele wereld en dat ze gebruik maken van frameworks bij het maken van websites/applicaties.
+
 ### De Voorhoede
+
+De Weekly Mingle van de voorhoede heb ik gemist, dit vanwege persoonlijke omstandigheden. Ik heb daarom wel een extra artikel geschreven.
 
 ### Build in Amsterdam
 
-Bij Build in Amsterdam kregen we een praatje over hoe ze bij Build in Amsterdam te werk gaan en kregen we uitleg over hoe je animaties op afbeeldingen kan maken op basis van scroll. De uitleg over de animatie vond ik lastig om te volgen, omdat er best wel wat dingen werden verteld waar ik nog nooit over had gehoord. 
+Bij Build in Amsterdam kregen we een praatje over hoe ze bij Build in Amsterdam te werk gaan en kregen we uitleg over hoe je animaties op afbeeldingen kan maken op basis van scroll, scrolling parallax effect. De uitleg over de animatie vond ik lastig om te volgen, omdat er best wel wat dingen werden verteld waar ik nog nooit over had gehoord. Wel zag het kantoor er super tof uit en Folkert-Jan was erg aardig. 

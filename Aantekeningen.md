@@ -38,6 +38,15 @@ Hierbij vond hij het heel belangrijk om te luisteren naar de feedback van de men
 
 Vitaly heeft tijdens de weekly nerd heel veel verteld. Hier zijn een aantal tips die hij heeft gegeven: 
 
+* Error messages formulier:
+  * Erg belangrijk!
+   * Laat de error messages bovenaan zien, niet onder het input veld
+* Navigatie: 
+  - Open de volgende laag in het menu met klik en niet met hover 
+  - Wees consistent 
+* Filters: 
+  - Zorg dat de pagina niet helemaal herlaad met elke aanpassing, maar alleen de dingen waarop wordt gefilterd.
+* Hou het simpel!
 * Disable buttons bij een formulier wanneer deze nog niet volledig is ingevuld. Geef daarbij aan wat de gebruiker nog moet doen om door te kunnen gaan naar de volgende stap.
 
 ### Chanel 
